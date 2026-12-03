@@ -1,0 +1,12 @@
+{
+  "name": "anime-replica",
+  "version": "1.1.0",
+  "author": {
+    "name": "小小魔术"
+  },
+  "description": "从动漫角色、形态与原片识别游戏复刻点。含《Fate》阿尔托莉雅（呆毛王、棉被王）的誓约胜利之剑和圣杯腐化形态（黑呆）的反转圣剑摩根案例与逐帧工具。",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "动漫道具与法术复刻"
+  }
+}
