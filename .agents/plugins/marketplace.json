@@ -1,7 +1,7 @@
 {
   "name": "anime-replica-kit",
   "interface": {
-    "displayName": "小小魔术 · 动漫复刻"
+    "displayName": "动漫道具与法术复刻套件"
   },
   "plugins": [
     {
@@ -12,7 +12,7 @@
       },
       "policy": {
         "installation": "AVAILABLE",
-        "authentication": "ON_INSTALL"
+        "authentication": "ON_USE"
       },
       "category": "Developer Tools"
     }

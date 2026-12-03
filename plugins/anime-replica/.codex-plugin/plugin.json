@@ -1,12 +1,43 @@
 {
   "name": "anime-replica",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "author": {
     "name": "小小魔术"
   },
-  "description": "从动漫角色、形态与原片识别游戏复刻点。含《Fate》阿尔托莉雅（呆毛王、棉被王）的誓约胜利之剑和圣杯腐化形态（黑呆）的反转圣剑摩根案例与逐帧工具。",
+  "homepage": "https://github.com/MrH0v0/anime-replica-kit",
+  "repository": "https://github.com/MrH0v0/anime-replica-kit",
+  "description": "从动漫角色、形态与原片识别可验证的游戏复刻点。含《Fate》阿尔托莉雅（呆毛王、棉被王）的誓约胜利之剑和圣杯腐化形态（黑呆）的反转圣剑摩根案例与逐帧校验工具。",
+  "keywords": [
+    "anime",
+    "replica",
+    "game-dev",
+    "minecraft",
+    "vfx",
+    "animation",
+    "frame-analysis",
+    "fate",
+    "excalibur"
+  ],
   "skills": "./skills/",
   "interface": {
-    "displayName": "动漫道具与法术复刻"
+    "displayName": "动漫道具与法术复刻",
+    "shortDescription": "从角色绰号与原片逐帧提取可验证的游戏复刻点，含双圣剑范例与逐帧校验工具",
+    "longDescription": "将模糊描述、角色绰号、原片片段与实机录屏转化为可验证的游戏复刻目标与分层实现方案。内置防漏帧校验脚本与《Fate》阿尔托莉雅双形态宝具实机案例，覆盖物品、主动招式、被动与时停、召唤物、材质交互及声音重建。",
+    "developerName": "小小魔术",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/MrH0v0/anime-replica-kit",
+    "defaultPrompt": [
+      "用 $anime-replica:anime-replica 诊断这次招式或法术为什么软、假、像贴图，先看参考和现版，保留原声。",
+      "用 $anime-replica:anime-replica 把我的角色绰号和参考片段转成可验证的复刻点，再按我指定的范围制作或审查。"
+    ],
+    "screenshots": [
+      "./skills/anime-replica/assets/contact-ab.png",
+      "./skills/anime-replica/assets/morgan-before.png",
+      "./skills/anime-replica/assets/morgan-after.png"
+    ]
   }
 }
