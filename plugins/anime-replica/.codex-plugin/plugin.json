@@ -1,6 +1,6 @@
 {
   "name": "anime-replica",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "author": {
     "name": "R & H"
   },
@@ -22,7 +22,7 @@
   "interface": {
     "displayName": "动漫道具与法术复刻",
     "shortDescription": "从角色绰号与原片逐帧提取可验证的游戏复刻点，含双圣剑范例与逐帧校验工具",
-    "longDescription": "将模糊描述、角色绰号、原片片段与实机录屏转化为可验证的游戏复刻目标与分层实现方案。内置防漏帧校验脚本与《Fate》阿尔托莉雅双形态宝具实机案例，覆盖物品、主动招式、被动与时停、召唤物、材质交互及声音重建。",
+    "longDescription": "将模糊描述、角色绰号、原片片段与实机录屏转化为可验证的游戏复刻目标与分层实现方案。内置防漏帧校验脚本与《Fate》阿尔托莉雅双形态宝具实机案例，覆盖物品、主动招式、被动与时停、召唤物、材质交互及声音重建。新增 Minecraft 方块人步法与发力指导，配合第一人称和全身侧视检查握持、接地及收势。",
     "developerName": "R & H",
     "category": "Developer Tools",
     "capabilities": [

@@ -1,6 +1,6 @@
 ---
 name: anime-replica
-description: 将动漫道具、招式或法术复刻为可交互游戏效果，适用于 Minecraft 模组及其他 2D/3D 游戏引擎。用户只给绰号、截图或“软、假、像贴图”等反馈，需要找对片源、审查生成素材、逐帧分析、设计动作音效与真实作用、按录屏改版或验收时使用。含《Fate》英灵阿尔托莉雅·潘德拉贡（呆毛王、棉被王）的宝具誓约胜利之剑（Excalibur、咖喱棒），以及她被圣杯腐化后（黑呆、Saber Alter）的反转圣剑摩根（Excalibur Morgan）范例。Use for anime-to-game replication and fidelity review.
+description: 将动漫道具、招式或法术复刻为可交互游戏效果，适用于 Minecraft 模组及其他 2D/3D 游戏引擎。涵盖 Minecraft 方块人的全身发力、步法、滑步排查和动作验收。用户只给绰号、截图或“软、假、像贴图、第一人称像牙签、手变形”等反馈，需要找对片源、审查生成素材、逐帧分析、设计动作音效与真实作用、按录屏改版或验收时使用。含《Fate》英灵阿尔托莉雅·潘德拉贡（呆毛王、棉被王）的宝具誓约胜利之剑（Excalibur、咖喱棒），以及她被圣杯腐化后（黑呆、Saber Alter）的反转圣剑摩根（Excalibur Morgan）范例。Use for anime-to-game replication and fidelity review.
 ---
 
 # 复刻动漫道具与法术
@@ -14,6 +14,8 @@ description: 将动漫道具、招式或法术复刻为可交互游戏效果，�
 | 绰号、一句感觉、零散截图、改口或标注图 | [理解意图](references/intent.md) | 对象和版本、不可丢的识别点、最能区分两种解释的检验 |
 | 缺镜头、要找原声、多版本混剪、自制图 | [找参考并审查](references/sources.md) | 按用途选源，记录采纳、排除和空缺 |
 | 有动态片源或录屏 | [逐帧与声音](references/frames.md) | 完整动作范围、逐页观察、原帧到事件的对应关系 |
+| Minecraft 方块人动作，含空手、持械、移动、受击或施法 | [方块人动作与步法](references/minecraft-motion.md) | 关键帧前确定支撑、重心和发力顺序。先看短段纯动作，再核实机双视角、特效和中断 |
+| 手持武器、拔取或近战，含握姿、尺寸、刃向和手臂异常 | [手持武器](references/build.md#手持武器) · [双视角复查](references/review.md#手持武器复查) | 先对照原版与项目同类动作。制作时保留人体比例，交付前自己看持握、发力与回收 |
 | 制作静态物品、主动招式、被动/时停、材质交互或召唤物 | [开发路线](references/build.md) | 先做能辨认的最小完整场景，再完成对应功能 |
 | 已有实现、迭代或交付 | [验证与复盘](references/review.md) | 同条件原速对照、最早偏差、修复验证、未确认项 |
 | 试用或评估本 Skill | [迁移练习](references/trials.md) | 先独立作答再评分，记录首轮漏项和返工原因 |

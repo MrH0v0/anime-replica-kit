@@ -2,6 +2,11 @@
 
 将动漫道具、招式或法术复刻为可交互游戏效果的 Agent Skill 与 Codex 插件市场套件（适用于 Minecraft 模组及其他 2D/3D 游戏引擎）。
 
+## 1.3.0 新增内容
+
+- [Minecraft 方块人动作与步法](plugins/anime-replica/skills/anime-replica/references/minecraft-motion.md) 从受力和支撑脚出发，说明如何在原版刚性四肢下表现重心转移，检查滑步、跳变和收势。附半砖踏步练习。
+- [手持武器](plugins/anime-replica/skills/anime-replica/references/build.md#手持武器) 和[双视角复查](plugins/anime-replica/skills/anime-replica/references/review.md#手持武器复查) 把武器比例、握点和遮挡分开检查，用同一组输入对齐玩家视角与旁观视角的接触时刻。
+
 ## 包含内容
 
 - **`.agents/plugins/marketplace.json`** 与 **`plugins/anime-replica/.codex-plugin/plugin.json`**：Codex 插件市场与插件清单。
