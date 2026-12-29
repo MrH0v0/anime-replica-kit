@@ -1,0 +1,13 @@
+take,event,tick
+R16,impact,0
+R16,floor_4,16
+R16,floor_32,16
+R16,floor_58,14
+R16,floor_110,5
+R16,floor_142,1
+R17,impact,0
+R17,floor_4,-13
+R17,floor_32,-12
+R17,floor_58,-11
+R17,floor_110,-7
+R17,floor_142,0

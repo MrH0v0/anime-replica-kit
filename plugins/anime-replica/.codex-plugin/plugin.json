@@ -1,12 +1,12 @@
 {
   "name": "anime-replica",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "author": {
     "name": "R & H"
   },
   "homepage": "https://github.com/MrH0v0/anime-replica-kit",
   "repository": "https://github.com/MrH0v0/anime-replica-kit",
-  "description": "从动漫角色、形态与原片识别可验证的游戏复刻点。含《Fate》阿尔托莉雅（呆毛王、棉被王）的誓约胜利之剑和圣杯腐化形态（黑呆）的反转圣剑摩根案例与逐帧校验工具。",
+  "description": "将原片转成可玩的道具与法术。拆解招牌姿态、蓄势和爆发，核对玩家视角、声音、逐拍命中和地形反馈。含双圣剑、闪耀于终焉之枪案例与校验工具。",
   "keywords": [
     "anime",
     "replica",
@@ -16,13 +16,14 @@
     "animation",
     "frame-analysis",
     "fate",
-    "excalibur"
+    "excalibur",
+    "rhongomyniad"
   ],
   "skills": "./skills/",
   "interface": {
     "displayName": "动漫道具与法术复刻",
-    "shortDescription": "从角色绰号与原片逐帧提取可验证的游戏复刻点，含双圣剑范例与逐帧校验工具",
-    "longDescription": "将模糊描述、角色绰号、原片片段与实机录屏转化为可验证的游戏复刻目标与分层实现方案。内置防漏帧校验脚本与《Fate》阿尔托莉雅双形态宝具实机案例，覆盖物品、主动招式、被动与时停、召唤物、材质交互及声音重建。新增 Minecraft 方块人步法与发力指导，配合第一人称和全身侧视检查握持、接地及收势。",
+    "shortDescription": "从原片拆解演出张力与玩家操作，用双视角实录和逐拍记录排查偏差",
+    "longDescription": "从绰号、形态、原片或实机反馈定位招牌动作与节奏。按需检查 Minecraft 步法和发力、第一人称构图、能量运动、声音与实际作用。含《Fate》誓约胜利之剑、反转圣剑摩根与闪耀于终焉之枪三个案例，可复查漏帧、连击漏判和事件时差。适用于道具、主动招式、被动与时停、召唤物及材质交互。",
     "developerName": "R & H",
     "category": "Developer Tools",
     "capabilities": [
@@ -32,7 +33,8 @@
     "websiteURL": "https://github.com/MrH0v0/anime-replica-kit",
     "defaultPrompt": [
       "用 $anime-replica:anime-replica 诊断这次招式或法术为什么软、假、像贴图，先看参考和现版，保留原声。",
-      "用 $anime-replica:anime-replica 把我的角色绰号和参考片段转成可验证的复刻点，再按我指定的范围制作或审查。"
+      "用 $anime-replica:anime-replica 把我的角色绰号和参考片段转成可验证的复刻点，再按我指定的范围制作或审查。",
+      "用 $anime-replica:anime-replica 查这段连击哪些拍真正扣血，拿同一回合的实录和服务端记录对齐。"
     ],
     "screenshots": [
       "./skills/anime-replica/assets/contact-ab.png",
